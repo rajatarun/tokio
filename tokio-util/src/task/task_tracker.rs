@@ -302,7 +302,7 @@ impl TaskTracker {
     /// returns immediately.
     ///
     /// The `wait` future is resistant against [ABA problems][aba]. That is, if the `TaskTracker`
-    /// becomes both closed and empty for a short amount of time, then it is guarantee that all
+    /// becomes both closed and empty for a short amount of time, then it is guaranteed that all
     /// `wait` futures that were created before the short time interval will trigger, even if they
     /// are not polled during that short time interval.
     ///
